@@ -56,7 +56,7 @@
 Automating VM provisioning and scalable infrastructure using version-controlled IaC  
 
 **[NetBridge (Azure Networking, Automation)](https://github.com/prak96/netbridge.git)**  
-Network automation and connectivity management using scripts and infrastructure concepts  
+Designing and automating Azure network infrastructure, including VNet connectivity, network segmentation, hybrid routing, and secure private access using Terraform.
 
 **[Insightscape (Monitoring, Backup, Optimization)](https://github.com/prak96/Insightscape.git)**  
 Optimizing Azure resource deployment with backup, monitoring, and data-driven insights workflows   
